@@ -1,9 +1,9 @@
 import React, { useState, Suspense } from 'react'
 import { Canvas } from '@react-three/fiber'
 import { Stage, OrbitControls, ContactShadows, Html, useProgress } from '@react-three/drei'
-import PoloShirt from './PoloShirt'
-import Cap from './Cap'
-import Shorts from './Shorts'
+import PoloShirt from './components/PoloShirt'
+import Cap from './components/Cap'
+import Shorts from './components/Shorts'
 
 function Loader() {
   const { progress } = useProgress()
